@@ -137,17 +137,19 @@ Anything it corrects or designs is judged on the render before delivery, at the 
 
 ## Benchmark
 
-The latest benchmark measures **Dimeyes v1.4**. Each of the 23 cases ran with and without the skill in a clean session, for 146 checks per condition. The v1.5 release records [Dimitri’s decisions on catalogue templates](references/calibration.md#five-moments-at-benediction-19-november-2026). Its formal benchmark has not been run, nor has 1.6's; 1.6 was checked with Dimitri's blind picks (see the changelog).
+The latest benchmark measures **Dimeyes v1.6.4** (2 December 2026). Each of the 23 cases ran with the skill in a clean session, for 146 checks. The run without the skill was not repeated: it is the v1.4 run of 18 November 2026, on the same model, cases and checks, with nothing changed on its side.
 
 | Run | Checks passed | Score |
 |---|---|---|
-| With Dimeyes | 139 / 146 | 95.2 % |
-| Without the skill | 110 / 146 | 75.3 % |
+| With Dimeyes v1.6.4 | 134 / 146 | 91.8 % |
+| With Dimeyes v1.4 | 139 / 146 | 95.2 % |
+| Without the skill (v1.4 run) | 110 / 146 | 75.3 % |
 
-- **The 14 cases of the 1.0 benchmark:** 81 / 85 with Dimeyes (95.3 %; 94.1 % on v1.3, 92.9 % on v1.0) and 64 / 85 without (75.3 %).
-- **The nine cases added in 1.3:** two near-finished product screens, two live parish and diocese sites, a project whose screens share tokens and components, a dialog, a settings screen that repeats a list, and two catalogue templates: 58 / 61 with Dimeyes (95.1 %; 93.4 % on v1.3) and 46 / 61 without (75.4 %).
+- **The 14 cases of the 1.0 benchmark:** 77 / 85 with Dimeyes (90.6 %; 95.3 % on v1.4, 94.1 % on v1.3, 92.9 % on v1.0) and 64 / 85 without (75.3 %).
+- **The nine cases added in 1.3:** two near-finished product screens, two live parish and diocese sites, a project whose screens share tokens and components, a dialog, a settings screen that repeats a list, and two catalogue templates: 57 / 61 with Dimeyes (93.4 %; 95.1 % on v1.4, 93.4 % on v1.3) and 46 / 61 without (75.4 %).
+- **Against v1.4** it lost 8 checks and gained 3. Most of the loss is one case, an agency client's homepage redesigned in its brand (3 checks: added eyebrows, a second secondary action in the hero, a few off-scale paddings). The other five: a near-finished screen graded *with changes* instead of *I'd sign it*, a quick radius answer without the optical exception, a catalogue template that dropped its date, time and place icons, a 40 px button in a new design, and two checkout findings that don't name their screen. It gained the two misses of the rosary landing design and the shared components' off-scale values.
 
-The cases and checks are the same as for v1.3, fixed before its runs. Each run was graded blind by two independent graders. They agreed on 286 of the 292 checks, and a third grader settled the other 6. The evaluation copy omitted the relevant sections of the calibration log, including Dimitri’s thirteenth check. Its voice reference still contained his critiques of the account settings, pricing and finance screens, so the skill had seen examples from those cases. Runs vary from one session to the next (the baseline moved by 6 checks between the v1.3 and v1.4 runs with nothing changed on its side), so compare each version with its own baseline. The test cases are kept in a separate private repository so the skill stays lean.
+The cases and checks are the same as for v1.3, fixed before its runs. Each run was graded blind by two independent graders. They agreed on 145 of the 146 checks, and a third grader settled the other one. The evaluation copy omitted the relevant sections of the calibration log, including Dimitri’s thirteenth check. Its voice reference still contained his critiques of the account settings, pricing and finance screens, so the skill had seen examples from those cases. The run sessions could not start another agent, so on the correct and design cases the verdict of step 7 was the author's own check, not an independent reader's. Runs vary from one session to the next (the baseline moved by 6 checks between the v1.3 and v1.4 runs with nothing changed on its side), so a difference of a few checks between versions is within that range. The test cases are kept in a separate private repository so the skill stays lean.
 
 Judged by Dimitri himself, blind. On catalogue templates, the change 1.4 brings and no benchmark case covers: in the last of three A/B rounds on 52 catalogue templates he picked the build 1.4 grew from 12 times, 1.3 4 times, a tie once and neither 3 times (6 to 3 on the twelve templates never tested). On interfaces, for 1.3: he accepted 42 of 45 corrections change by change, and in three A/B rounds on 18 screens he picked the 1.3 rules 11 times, the build before them 4, and neither 3.
 
