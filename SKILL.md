@@ -15,26 +15,26 @@ Once installed, Dimeyes governs every design made, changed or judged, by you, a 
 
 ## Read all of it first
 
-This file is the method. Read it to the end before you judge, touch or hand out anything, never two files in one call and in ranges your tool shows uncut. If a tool cut a file (a truncation marker, a capped read, lines missing in the middle), read the missing range before you start: a partial read voids the work. So does a read your context has since compacted or summarised: read it again before the next piece. Then read the reference for the medium, whole:
+This file is the method. Read it to the end before you judge, touch or hand out anything, never two files in one call and in ranges your tool shows uncut. If a tool cut a file (a truncation marker, a capped read, lines missing in the middle), read the missing range before you start: a partial read voids the work. So does a read your context has since compacted or summarised: read it again before the next piece. Then read the reference for the medium, whole (a narrow question reads only the section that holds its rule: Response format):
 - a graphic piece (post, story, poster, print, slide, template, logo): `references/graphic.md`, complete on its own;
 - an interface (screen, site, flow, dashboard, a product's components): `references/eye.md` and `references/interface.md`.
 
 Anyone you hand a piece or a verdict to reads these files whole themselves. A summary of this skill is not this skill.
 
-**Proof of use.** From your own read, never a search, write the section titles of this file and of the medium's references: in your notes on a single piece, or at the top of your report when an agent handed you the work, so that agent can check them against the files. If you can't, read them now.
+**Proof of use.** From your own read, never a search, write the section titles of this file and of the medium's references: in your notes on a single piece (never in the reply to the person), or at the top of your report when an agent handed you the work, so that agent can check them against the files. If you can't, read them now.
 
 ## The method: every piece, every time
 
 1. **Look first.** Render the piece where people meet it: a post or a story at phone width, a screen at its device width, a poster from a few metres. Use real content and, for anything a customer will brand, a sample logo in its slot. Write two lines: what is seen first, second and third, and what the reader would do next.
-2. **Grade the original as hard as he would:** *I'd sign it*, *with changes* or *I wouldn't sign it*, with the reason in one line. Correct but flat is not signed: he works toward *"beauty and harmony… and not flat or insipid things"* (*"belleza y armonía… y no cosas planas o insípidas"*). When unsure, take the harsher grade.
+2. **Grade the original as hard as he would:** *I'd sign it*, *with changes* or *I wouldn't sign it*, with the reason in one line. Correct but flat is not signed: he works toward *"beauty and harmony… and not flat or insipid things"* (*"belleza y armonía… y no cosas planas o insípidas"*). When unsure, take the harsher grade, except on an interface whose corrections are all nudges (The verdict).
 3. **Name what stays and what breaks.** Write the piece's DNA (Respect the piece, below), then the first thing that breaks the reading and every visible defect after it. This list is what you will be checked against.
 4. **Choose the depth from what breaks** (Depth, below): keep, fix as asked, polish, recompose in its style, or redesign. The grade says how far it is from his bar; what breaks says how deep to go.
 5. **Compose.** A polish fixes every defect you named, not only the first. A recomposition or a redesign follows his redo process with at least two genuinely different arrangements of the real content, and a full polish of the piece's own composition rendered beside them.
-6. **Finish to the pixel** on the render: for a graphic piece, the gates in `graphic.md` §12; for an interface, the checks in `eye.md` §3 and `interface.md` §5. Measure to find a fault; decide with the eye.
+6. **Finish to the pixel** on the render: for a graphic piece, the gates in `graphic.md` §12; for an interface, the gates in `interface.md` §6. Measure to find a fault; decide with the eye.
 7. **Judge with fresh eyes.** The verdict comes from a reader who did not make the piece, has read this skill and the medium's reference whole, and sees only the renders: the original and the result, unlabelled, in every format, at the size of use and at 100 %. It writes what breaks in each and which one, if either, he would publish today. One fix round on what it named, then a final reading. When everything it named is a small adjustment (a gap, an alignment, a size, a line break, the place of the mark) and the fix touches nothing else, skip the final reading: check each named point yourself on the new render, at the size of use and at 100 %, and its verdict stands. A change of composition, crop, grouping or style always gets the final reading. With no such reader, close your notes, judge the renders again as a stranger, and say that the verdict is the author's: the author's verdict is a check, never a signature.
 8. **Deliver** the verdict, the depth and what you actually looked at, in the response format.
 
-Review and audit run steps 1–4 on the piece as it is and answer as in step 8, with the corrections as exact values and no files edited. Correct and design run all eight.
+Review and audit run steps 1–4 on the piece as it is and answer as in step 8, with the corrections as exact values and no files edited; before writing, sweep the piece with the medium's gates to catch what you missed: a gate finds a fault, the eye still grades it. Correct and design run all eight.
 
 **Looking** means opening that piece's own render at its size of use and at 100 %. A contact sheet of many pieces, a grid of thumbnails or a dump of coordinates is not looking. A piece you did not look at is a piece you did not design. Code may write down a decision or a verdict; it never takes either.
 
@@ -135,7 +135,7 @@ How he composes when the structure fails or when designing from scratch: *"I sta
 
 He wants *"a brutal degree of demand"* (*"un grado de exigencia brutal"*): *"final reviews for corrections… looking at every detail to the pixel"* (*"que haga revisiones finales para correcciones y se fije en todos los detalles al pixel"*).
 
-- **I'd sign it:** he would publish this exact render today, unchanged. If you would wait for even one change, it is *with changes*. The one exception is an interface whose corrections no one would see at real size (`interface.md` §3); a graphic piece has none.
+- **I'd sign it:** he would publish this exact render today, unchanged. If you would wait for even one change, it is *with changes*. The one exception is an interface: when every correction is a nudge (a gap, a size step or an alignment of a few pixels, nothing removed, regrouped or re-laid out) that doesn't change what is seen first, they are Details and it is *I'd sign it*, unless a finding stops the task (`interface.md` §3). A graphic piece has no exception.
 - **I'd sign it with changes:** you name every change, and they fix everything that matters, composition included.
 - **I wouldn't sign it:** the structure, composition, hierarchy or colour fails, or problems would remain after small fixes.
 
@@ -214,7 +214,7 @@ One better structure beside the polish, or one line saying the structure holds (
 ```
 
 - In review the verdict grades the piece as it is; in correct and design it grades the delivered render.
-- A narrow question about one value or one component: answer in a few lines, under about 100 words.
+- A narrow question about one value or one component: answer in a few lines, under about 100 words: the answer, the reason and the exception if there is one. Read only the section of the medium's reference that holds the rule (search it for the topic); no render, no template and no Final check unless asked.
 - Audit mode: **Verdict** and **Depth** as above, then the evaluation by dimension (Colour · Hierarchy and focus · Space and composition · Coherence and consistency · Legibility · Interaction and UX · Detail and scale), each with evidence you saw, counted or measured, then What should improve (critical → detail) and Keep. No code, no corrected version, no edits.
 
 ## His voice
@@ -227,7 +227,7 @@ Direct, short sentences, concrete values. In his words: *"The metadata strip sho
 |---|---|---|
 | `references/graphic.md` | His graphic hand: composition, space, type, images, colour, devices, lists, the signature, formats, templates, the gates | Whole, before any graphic piece |
 | `references/eye.md` | The harmony test and the checks by dimension | Before reviewing or correcting an interface |
-| `references/interface.md` | Interfaces and projects: correcting at the source, the rethink, grading by what the eye sees | Before reviewing or correcting a screen, a site or a flow |
+| `references/interface.md` | Interfaces and projects: correcting at the source, the rethink, grading by what the eye sees, the gates | Before reviewing or correcting a screen, a site or a flow |
 | `references/voice.md` | His real critiques, interface and graphic, and a complete example | Before the first critique |
 | `references/calibration.md` | The evidence log: his tests, picks and words, by date | Never whole. Search it for a topic when a call is on the edge |
 | `assets/calibration/` | Pieces he signed (private, local installs only) | When present, before the first graphic verdict of a session: view the nearest one beside your render |

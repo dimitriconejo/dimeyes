@@ -128,7 +128,7 @@ Cover each device, then put it back: does it carry information, the concept or t
 | A border around a photo; underlines under data (*"they create noise"* (*"generan ruido"*)) | A repetition that gives the piece its rhythm |
 | Lines that separate nothing, or too many of them (*"too many lines"* (*"demasidas lineas"*)) | A meaningful motif that expresses the subject |
 
-- An icon stays only when it reads at phone size (about the cap height of its text or larger), comes from one family at one opacity, and carries information.
+- An icon that carries information stays and is executed cleanly: it reads at phone size (about the cap height of its text or larger), comes from one family at one opacity and sits on its text's axis. Beside practical data (date, time, place, price) it carries information, because it makes the data scannable: a faulty one there is fixed, not removed. An icon that carries nothing goes.
 - Hairlines are 2–3 px at 1080 so they survive the phone.
 - **Concentric curves.** A line or a frame inside a curved block keeps a constant strip through the curve: inner radius = outer radius − inset on a convex corner, + inset around a concave cut-out; arcs meant to run parallel share one centre. Check the strip on the straight, at the join and halfway through the turn: *"the line's roundness isn't done right to be consistent with the negative border radius of the corners"* (*"no se hace bien la redondez de la linea para ser consistente con el border radius negativo de loas esquinas"*).
 
@@ -138,7 +138,7 @@ Cover each device, then put it back: does it carry information, the concept or t
 - **Rhythm:** rows breathe for their type size, neither cramped nor drifting apart (*"less air between the rows"* (*"menos aire entre las filas"*) on one piece, *"so the checklist breathes"* (*"que el checklist respire"*) on another: the relationship decides). In his test, 40 px data rows read comfortably 20 apart: *"a touch of air… very easy to read"* (*"un pelín de aire… muy fácil de leer"*). The gap between rows is smaller than the gap between the list and its title or its framing rule.
 - **Practical data** (when, where, how much, how to book) is its own level, categorised by line breaks, order and gaps, with the key datum first and leading by weight, and its figures big. Never one uniform small block, and never new labels or styles to categorise it. Inline items in one category take a middle dot (day · time). Keep the hour beside the event it times.
 - **Don't pile everything at the top.** A kicker, the title, a description and an availability line stacked together *"overload the top"* (*"sobrecarga arriba"*): spread them across the groups.
-- **Icons in stacked rows** only where they help scanning: one set, one size and one opacity for the whole set (about 64 %), never one tone per row: *"that way you don't create visual noise by putting in a lot of shades of white"* (*"así no se genera ruido visual poniendo un montón de tonalidades de blanco"*).
+- **Icons in stacked rows** where they help scanning (when, where, how much), fixed rather than removed: one set, one size and one opacity for the whole set (about 64 %), never one tone per row: *"that way you don't create visual noise by putting in a lot of shades of white"* (*"así no se genera ruido visual poniendo un montón de tonalidades de blanco"*).
 - **A post is not a flyer.** On a one-off post, keep what the reader needs to act; move the rest to the caption and list what moved. A template keeps its slots.
 
 ## 9. The signature
@@ -192,7 +192,7 @@ Run every gate on the final render, at phone size and at 100 %, in every format.
 8. **Line breaks:** by meaning; no widow, no line-ending dot, no split time, name or date.
 9. **Edges:** one margin; everything inside the safe area; images bleed or align; peers equal; shared edges meet; display words reach the width they imply; nothing nearly touches.
 10. **Images and gradients:** every image fills its frame and adapts to the composition, never the reverse; every fade checked at 100 % with no seam or band.
-11. **Devices:** each earns its place; no tiny icon, fake seal, decorative box or surplus line; curves concentric.
+11. **Devices:** each earns its place; no fake seal, decorative box or surplus line; an icon that marks data reads at phone size, in one set and one tone; curves concentric.
 12. **The signature:** on an axis or in a safe corner, clear of the nearest line, aligned with what it faces, legible at phone size, the same px in every format, never floating; the piece complete without it.
 13. **Formats:** each viewed on its own at phone size; the story not compressed, its signature not tiny, no text smaller than in the square.
 14. **Robustness:** a shorter and a longer text still work; the template serves other words for its occasion.
