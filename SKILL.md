@@ -42,7 +42,8 @@ Review and audit run steps 1–4 on the piece as it is and answer as in step 8, 
 - Render every format and candidate of a piece in one call and look at them first at the size of use, side by side: one image of one piece's formats or candidates, each at phone width, is looking at the size of use.
 - At 100 %, open crops of the areas you are checking, and each whole render once, when the piece is finished and before the reader sees it.
 - Take distances, edges and safe-area margins from a tool that measures the render's ink rather than from repeated zooms; confirm on a crop what figures can't tell (an optical edge, an overhang, a hairline). The eye still decides.
-- Fix in one round every named defect that doesn't interact with the others, then render. A render per nudge spends the reading on nothing.
+- Fix in one round every named defect that doesn't interact with the others, then render. A render per nudge spends the reading on nothing. Plan on one build, one fix round and the final look; every further render answers a defect you named.
+- Look at a long page whole at phone width; at desktop, by its first view and the crops you check.
 - Send independent reads and renders together in one step, never one per step.
 - Keep notes to the DNA, the defect list and each decision with its reason. Don't re-read a file your context still holds whole.
 
@@ -119,7 +120,7 @@ How he composes when the structure fails or when designing from scratch: *"I sta
 1. **Order the content.** List every line and sort it: what it is (title, message), when and where, how to act, who signs. The list is a contract: every item reaches the final piece or, on a one-off post, the caption, named in your answer (`graphic.md` §8). Merge only what says the same thing twice; add no words of your own.
 2. **Redefine or remove.** Every device carries information or the concept, or it goes. Where a label could become a simple graphic element that fully carries its meaning, try it.
 3. **Choose what carries the idea:** a photograph, a phrase, a figure or a relationship between elements. Decide what the reader sees together and what follows.
-4. **Compose at least two genuinely different arrangements** with the real words and assets, inside the DNA: not one layout nudged twice. The content chooses the composition, never a formula shared with other pieces. Compare them, and the polish of the original composition, at the size of use; keep the strongest, or combine the best parts when each wins somewhere.
+4. **Compose at least two genuinely different arrangements** with the real words and assets, inside the DNA: not one layout nudged twice. The content chooses the composition, never a formula shared with other pieces. Compare them, and the polish of the original composition, at the size of use; keep the strongest, or combine the best parts when each wins somewhere. On an interface, compare them as first views at phone width in one image, and build only the one you keep.
 5. **Finish to the pixel**, then judge.
 
 ## Rounds of feedback
@@ -231,8 +232,10 @@ Direct, short sentences, concrete values. In his words: *"The metadata strip sho
 | `references/voice.md` | His real critiques, interface and graphic, and a complete example | Before the first critique |
 | `references/calibration.md` | The evidence log: his tests, picks and words, by date | Never whole. Search it for a topic when a call is on the edge |
 | `assets/calibration/` | Pieces he signed (private, local installs only) | When present, before the first graphic verdict of a session: view the nearest one beside your render |
-| `references/system.md`, `profile.md`, `layouts.md`, `referents.md` | His own interface style, measured | Only when designing an interface for him or "like him" |
+| `references/system.md` | His own interface style as rules: composition, checklist, tokens, recipes | Only when designing an interface for him or "like him": §1–§3 whole, then the tokens, recipe or screen you need |
+| `references/profile.md`, `layouts.md`, `referents.md` | The measured evidence behind `system.md` | Never whole: search one for a value `system.md` doesn't settle |
 | `scripts/measure-graphic.py`, `.js` | Measures a graphic piece built in HTML | To locate faults on an HTML render |
+| `scripts/check-scale.py` | Spacing values off the design's base or his scale, in CSS and HTML | Before delivering any interface you wrote or changed in code |
 | `scripts/measure-ink-field.py` | Clearances and centring from ink rectangles you supply | To check a centring claim when you have the rectangles |
 | `scripts/measure.js` | Measures a rendered web layout | Websites only |
 
