@@ -24,22 +24,37 @@ jobs:
         with:
           ref: ${{ env.TAG }}
 
+      # Nothing ships unless the tagged commit passes: versions match the tag, the CHANGELOG
+      # section is written, the ZIP holds the skill only, every script's self-test passes.
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Release checks
+        env:
+          DIMEYES_TAG: ${{ env.TAG }}
+        run: python tools/check.py
+
       # git archive honours export-ignore, so the ZIP holds only the skill, under dimeyes/.
+      # Claude.ai's uploader takes only the standard frontmatter keys, so the ZIP's SKILL.md
+      # drops argument-hint (it only drives Claude Code's slash-command hint).
       - name: Build dist/dimeyes.zip
         run: |
-          mkdir -p dist
-          git archive --format=zip --prefix=dimeyes/ -o dist/dimeyes.zip HEAD
+          mkdir -p dist/zip
+          git archive --format=tar --prefix=dimeyes/ HEAD | tar -x -C dist/zip
+          sed -i '2,/^---$/{/^argument-hint:/d;}' dist/zip/dimeyes/SKILL.md
+          (cd dist/zip && zip -qrX ../dimeyes.zip dimeyes)
           unzip -l dist/dimeyes.zip
+          sed -n '1,/^---$/p' dist/zip/dimeyes/SKILL.md
 
       - name: Create or update the release
         run: |
           version="${TAG#v}"
-          # Notes come from the README changelog line "- **X.Y.Z** (date): ...".
-          notes="$(grep -F -e "- **${version}** " README.md | head -n 1 | sed 's/^- //')"
-          [ -n "$notes" ] || notes="dimeyes ${TAG}. See the changelog in the README."
+          # Notes are the CHANGELOG.md section under "## X.Y.Z (date)", up to the next "## ".
+          awk -v v="$version" '/^## /{ if (f) exit; f = ($2 == v); next } f' CHANGELOG.md > dist/notes.md
+          grep -q '[^[:space:]]' dist/notes.md || echo "dimeyes ${TAG}. See CHANGELOG.md." > dist/notes.md
           if gh release view "$TAG" > /dev/null 2>&1; then
             gh release upload "$TAG" dist/dimeyes.zip --clobber
-            gh release edit "$TAG" --title "dimeyes $TAG" --notes "$notes"
+            gh release edit "$TAG" --title "dimeyes $TAG" --notes-file dist/notes.md
           else
-            gh release create "$TAG" dist/dimeyes.zip --verify-tag --title "dimeyes $TAG" --notes "$notes"
+            gh release create "$TAG" dist/dimeyes.zip --verify-tag --title "dimeyes $TAG" --notes-file dist/notes.md
           fi

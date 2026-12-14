@@ -5,15 +5,21 @@ Renders the page in headless Chrome at the canvas size, runs measure-graphic.js 
 and images have loaded, and prints the report: text margins, the gaps between line bodies, text styles,
 alignment axes, the safe area and the logo, with FAIL / WARN / INFO flags from references/graphic.md §12.
 
-usage: python3 measure-graphic.py corrected.html --size 1080x1350 [--safe 96,80,120,80] [--json report.json]
+usage: python3 measure-graphic.py corrected.html --size 1080x1350 [--safe 96,80,120,80] [--json report.json] [--root DIR]
 
 --safe is top,right,bottom,left in px; leave it out to use the platform's safe area for the canvas
 shape (feed square, feed portrait, story). Pass the product's own safe area when it has one.
+The page is served on 127.0.0.1 for the measure, never opened as file://: from the top of its git work tree, so ../
+paths to fonts and photos resolve, else from its own folder, or from --root. Files that did not load are listed first.
 Needs Google Chrome, Chromium or Edge; set CHROME to its path if it isn't found. Standard library only.
 Exit code: 0 when there is no FAIL, 1 when there is at least one, 2 when the page couldn't be measured.
+Self-test: python3 measure-graphic.py --selftest
 """
-import argparse, html, json, os, re, shutil, signal, subprocess, sys, tempfile
+import argparse, json, os, re, shutil, sys, tempfile
 from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _chrome  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 TIMEOUT = 90
@@ -24,38 +30,35 @@ def die(msg):
     sys.exit(2)  # 1 means the piece has a FAIL
 
 
-def find_chrome():
-    if os.environ.get('CHROME'):
-        return os.environ['CHROME']
-    for p in ('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
-              '/Applications/Chromium.app/Contents/MacOS/Chromium',
-              '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
-              r'C:\Program Files\Google\Chrome\Application\chrome.exe',
-              r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe'):
-        if Path(p).exists():
-            return p
-    for name in ('google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'chrome', 'msedge'):
-        if shutil.which(name):
-            return shutil.which(name)
-    die('Chrome not found. Set CHROME to the browser path.')
-
-
-def kill_tree(proc):
-    """Chrome leaves renderer helpers behind when only its main process dies, so kill its whole group."""
+def measure(path, opts, root=None):
+    """Load the page at the canvas size, wait for its fonts and images; returns measure-graphic.js's report and the
+    notes on what did not load."""
+    js = (HERE / 'measure-graphic.js').read_text(encoding='utf-8').rstrip().rstrip(';')
+    run = ('new Promise(function(r){setTimeout(r,400);}).then(function(){window.DIMEYES_OPTS=' + json.dumps(opts) + ';'
+           'try{return JSON.stringify((\n' + js + '\n));}catch(e){return JSON.stringify({error:String(e&&e.stack||e)});}})')
+    srv, url = _chrome.serve_file(path, root)
     try:
-        os.killpg(proc.pid, signal.SIGKILL) if hasattr(os, 'killpg') else proc.kill()
-    except OSError:
-        pass  # already gone
-    proc.wait()
+        with _chrome.Browser(TIMEOUT) as b:
+            b.open(url, opts['width'], opts['height'])
+            rep = json.loads(b.eval(run))
+            return rep, b.notes(srv)
+    finally:
+        _chrome.stop(srv)
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('html')
-    ap.add_argument('--size', required=True, help='canvas WxH in px, e.g. 1080x1350')
+    ap.add_argument('html', nargs='?')
+    ap.add_argument('--size', help='canvas WxH in px, e.g. 1080x1350')
     ap.add_argument('--safe', help='top,right,bottom,left in px (default: the platform safe area for the shape)')
     ap.add_argument('--json', help='also write the full report here')
+    ap.add_argument('--root', help='the folder to serve the page from (default: the top of its git work tree, else its folder)')
+    ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args()  # exits 2 on bad arguments
+    if a.selftest:
+        sys.exit(selftest())
+    if not a.html or not a.size:
+        die('pass the HTML file and --size, e.g. measure-graphic.py post.html --size 1080x1350')
 
     m = re.fullmatch(r'(\d+)[x×](\d+)', a.size)
     if not m:
@@ -71,68 +74,23 @@ def main():
             opts['safe'] = []
         if len(opts['safe']) != 4:
             die('--safe needs four whole numbers: top,right,bottom,left')
+    if not os.path.isfile(a.html):
+        die(f'cannot read {a.html}: no such file.')
 
-    src = Path(a.html).resolve()
     try:
-        page = src.read_text(encoding='utf-8')
-    except OSError as e:
-        die(f'cannot read {a.html}: {e.strerror}.')
-    except UnicodeDecodeError:
-        die(f'{a.html} is not UTF-8 text.')
-    js = (HERE / 'measure-graphic.js').read_text(encoding='utf-8').rstrip().rstrip(';')
-    probe = (
-        '<script>window.DIMEYES_OPTS=' + json.dumps(opts) + ';'
-        'window.__dimeyesRun=function(){return (\n' + js + '\n);};'
-        'Promise.all([document.fonts?document.fonts.ready:0,new Promise(function(r){'
-        'document.readyState==="complete"?r():addEventListener("load",r);})]).then(function(){setTimeout(function(){'
-        'var out;try{out=JSON.stringify(window.__dimeyesRun());}catch(e){out=JSON.stringify({error:String(e&&e.stack||e)});}'
-        'var pre=document.createElement("pre");pre.id="dimeyes-report";pre.style.display="none";pre.textContent=out;'
-        'document.body.appendChild(pre);},400);});</script>'
-    )
-    page = re.sub(r'</body\s*>', lambda _: probe + '</body>', page, count=1, flags=re.I) if re.search(r'</body\s*>', page, re.I) else page + probe
-
-    chrome = find_chrome()
-    signal.signal(signal.SIGTERM, lambda *_: die('stopped.'))  # so the cleanup below still runs
-    tmp = profile = proc = None
-    try:
-        # The probe page sits next to the original so relative paths (photos, fonts) still resolve.
-        try:
-            fd, tmp = tempfile.mkstemp(prefix='.dimeyes-measure-', suffix='.html', dir=str(src.parent))
-            with os.fdopen(fd, 'w', encoding='utf-8') as f:
-                f.write(page)
-            profile = tempfile.mkdtemp(prefix='dimeyes-chrome-')
-        except OSError as e:
-            die(f'cannot write the probe page next to {src.name}: {e}')
-        # File access lets the measure read a local logo's pixels to find its ink.
-        cmd = [chrome, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
-               '--allow-file-access-from-files', f'--user-data-dir={profile}', '--virtual-time-budget=8000',
-               f'--window-size={w},{h}', '--dump-dom', Path(tmp).as_uri()]
-        try:
-            proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, encoding='utf-8',
-                                    start_new_session=True)
-        except OSError as e:
-            die(f'cannot start Chrome ({e}).')
-        try:
-            dom = proc.communicate(timeout=TIMEOUT)[0]
-        except subprocess.TimeoutExpired:
-            die(f'Chrome did not finish in {TIMEOUT} s; no report.')
-    finally:
-        if proc:
-            kill_tree(proc)
-        if tmp:
-            os.unlink(tmp)
-        if profile:
-            shutil.rmtree(profile, ignore_errors=True)
-
-    found = re.search(r'<pre id="dimeyes-report"[^>]*>(.*?)</pre>', dom or '', re.S)
-    if not found:
-        die('the page did not finish rendering; no report.')
-    try:
-        rep = json.loads(html.unescape(found.group(1)).strip())
+        rep, notes = measure(a.html, opts, a.root)
+    except _chrome.NoChrome as e:
+        die(f'{e}; without a browser, measure on the render by eye and mark values ~.')
+    except _chrome.ChromeError as e:
+        die(f'{e}; no report.')
     except ValueError:
         die('the measure returned no readable report.')
+    except OSError as e:
+        die(f'{e}; no report.')
     if 'error' in rep:
         die('the measure failed in the page: ' + rep['error'].strip().split('\n')[0])
+    for n in notes:
+        print(n)
     print(rep['summary'])
     if a.json:
         try:
@@ -142,5 +100,38 @@ def main():
     sys.exit(1 if rep['counts']['FAIL'] else 0)
 
 
+def selftest():
+    try:
+        _chrome.find()
+    except _chrome.NoChrome as e:
+        print('skipped: ' + str(e))
+        return 2
+    tmp = tempfile.mkdtemp(prefix='dimeyes-graphic-test-')
+    try:
+        # The logo file has transparent margins: its ink can only be found by reading its pixels, which needs the page
+        # and the logo on the same origin (served over 127.0.0.1, no file-access flag).
+        Path(tmp, 'logo.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100">'
+                                         '<rect x="50" y="25" width="100" height="50" fill="#111"/></svg>', encoding='utf-8')
+        Path(tmp, 'post.html').write_text(
+            '<!doctype html><meta charset="utf-8"><style>body{margin:0;width:1080px;height:1350px;position:relative;'
+            'font-family:Georgia,serif;background:#f4efe6}h1{position:absolute;left:120px;top:20px;margin:0;font-size:96px;'
+            'line-height:1}p{position:absolute;left:120px;top:400px;margin:0;font-size:40px}'
+            'img{position:absolute;left:440px;top:1100px}</style><h1>Adviento ❦</h1><p>Misa a las 19:00 · ñ</p>'
+            '<img class="logo" src="logo.svg" width="200" height="100" alt="">', encoding='utf-8')
+        rep, notes = measure(os.path.join(tmp, 'post.html'), {'width': 1080, 'height': 1350})
+        assert 'error' not in rep and notes == [], (rep.get('error'), notes)
+        assert rep['summary'].startswith('Canvas 1080×1350'), rep['summary']
+        assert any(f['level'] == 'FAIL' and f['code'] == 'safe-area' for f in rep['flags']), rep['flags']
+        assert rep['logos'] == [{'x0': 490, 'y0': 1125, 'x1': 590, 'y1': 1175}], rep['logos']
+        assert len(rep['lines']) == 2, rep['lines']
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    print('selftest ok')
+    return 0
+
+
 if __name__ == '__main__':
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stderr.reconfigure(encoding='utf-8')
     main()

@@ -7,6 +7,12 @@
 //   offBase lists the values off that base with their counts: the primary list for third-party designs.
 // - offDimitriScale: elements whose spacing is off his scale, rarest values first, capped at 40.
 //   6 and 10 are on his scale; 36 is tolerated and not listed. Set window.DIMEYES_SCALE to override the scale.
+// - targets: the hit area of every control, probed with elementFromPoint every 1 px along the centre row and column of a
+//   44×44 box centred on it (a hit on the control, inside it, or on a label that activates it counts). A label is
+//   probed as the target only when it wraps its control or its control is hidden; a field's own label is not a target.
+//   under44 lists the controls whose hit extent is under 44 wide or tall, with their text and box; links inside running
+//   text are counted, not listed. It scrolls each control into the middle of the view to probe it, then scrolls back;
+//   notProbed counts controls it could not reach (off screen, past the first 400, or after 8 s: timedOut).
 (() => {
   const vw = innerWidth, vh = innerHeight;
   const px = v => Math.round(parseFloat(v) || 0);
@@ -104,10 +110,45 @@
   // Visual gap between the content of consecutive sections
   const sectionGaps = sections.slice(1).map((s, i) => { const p = sections[i]; return (s.top + s.insetTop) - (p.top + p.h - p.insetBottom); });
 
+  // Hit areas
+  const CTRL = 'a[href], button, input:not([type=hidden]), select, textarea, summary, label, [role=button], [role=link], [role=switch], [role=checkbox], [role=radio], [role=tab], [role=menuitem], [onclick], [tabindex]:not([tabindex^="-"])';
+  const hiddenInput = el => el.labels && el.labels.length && (getComputedStyle(el).opacity === '0' || el.getBoundingClientRect().width * el.getBoundingClientRect().height <= 4);
+  const ctrls = [...document.querySelectorAll(CTRL)].filter(el => vis(el)
+    // a label is the target when it wraps its control or the control is hidden; otherwise the control is, with its label
+    && !(el.tagName === 'LABEL' && !(el.control && (el.contains(el.control) || hiddenInput(el.control))))
+    && !(/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) && (el.closest('label') || hiddenInput(el)))); // its label is the target
+  const sx = scrollX, sy = scrollY, under44 = [], list = ctrls.slice(0, 400), t0 = performance.now();
+  let probed = 0, inTextLinks = 0, notProbed = ctrls.length - list.length, timedOut = false;
+  for (let i = 0; i < list.length; i++) {
+    if (performance.now() - t0 > 8000) { timedOut = true; notProbed += list.length - i; break; }
+    const el = list[i], p = el.parentElement;
+    if (el.tagName === 'A' && getComputedStyle(el).display === 'inline' && p && /\p{L}/u.test([...p.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(''))) { inTextLinks++; continue; } // a link in a sentence
+    scrollTo({ left: sx, top: sy, behavior: 'instant' }); // the box is reported as the page lies at load (fixed bars included)
+    let r = el.getBoundingClientRect();
+    const box = [Math.round(r.left + sx), Math.round(r.top + sy), Math.round(r.width), Math.round(r.height)];
+    scrollTo({ left: Math.max(0, r.left + sx - vw / 2 + r.width / 2), top: Math.max(0, r.top + sy - vh / 2 + r.height / 2), behavior: 'instant' });
+    r = el.getBoundingClientRect();
+    const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    if (cx < 0 || cx > vw || cy < 0 || cy > vh) { notProbed++; continue; }
+    const owns = h => !!h && (el.contains(h) || (h.closest('label') && h.closest('label').control === el) || (el.tagName === 'LABEL' && el.control && el.control.contains(h)));
+    let x0 = 99, x1 = -99, y0 = 99, y1 = -99;
+    // 44 probes per axis, on the control's own pixel grid: Chrome hits x in (left - 1, right), so 43 px reads 43
+    const kx = Math.round(r.width / 2) - 22, ky = Math.round(r.height / 2) - 22;
+    for (let k = 0; k < 44; k++) {
+      if (owns(document.elementFromPoint(r.left + kx + k, cy))) { x0 = Math.min(x0, k); x1 = Math.max(x1, k); }
+      if (owns(document.elementFromPoint(cx, r.top + ky + k))) { y0 = Math.min(y0, k); y1 = Math.max(y1, k); }
+    }
+    probed++;
+    const hw = x1 < x0 ? 0 : x1 - x0 + 1, hh = y1 < y0 ? 0 : y1 - y0 + 1;
+    if (hw < 44 || hh < 44) under44.push({ el: label(el) + (el.getAttribute('aria-label') ? ' [' + el.getAttribute('aria-label').slice(0, 32) + ']' : '') + (el.type && el.tagName === 'INPUT' ? ' (' + el.type + ')' : ''), hit: [hw, hh], box });
+  }
+  scrollTo({ left: sx, top: sy, behavior: 'instant' });
+  const targets = { controls: ctrls.length, probed, inTextLinks, notProbed, timedOut, under44Count: under44.length, under44: under44.slice(0, 60) };
+
   return {
     url: location.href, vw, vh, docH: document.documentElement.scrollHeight,
     header: headerInfo, sections, sectionGaps, grids, axes, centeredTextRuns: centered, textRuns: texts.length,
     spacingTop: spacing.slice(0, 24), base, offBase, offDimitriScale,
-    type: top(tt, 18), radii: top(rt, 10), textColors: top(ct, 8), backgrounds: top(bgt, 8)
+    type: top(tt, 18), radii: top(rt, 10), textColors: top(ct, 8), backgrounds: top(bgt, 8), targets
   };
 })()

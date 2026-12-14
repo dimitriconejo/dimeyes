@@ -1,0 +1,24 @@
+{
+  "name": "dimeyes",
+  "description": "Dimitri Conejo Sanz's design eye as an agent skill: Dimeyes reviews, audits, corrects and designs interfaces and graphic pieces.",
+  "owner": {
+    "name": "Dimitri Conejo Sanz"
+  },
+  "plugins": [
+    {
+      "name": "dimeyes",
+      "source": "./",
+      "description": "Review, audit, correct and design with the eye of Dimitri Conejo Sanz, a strict, pixel-level UX/UI and product designer whose north star is harmony.",
+      "category": "design",
+      "tags": [
+        "design",
+        "design-review",
+        "ux",
+        "ui",
+        "graphic-design",
+        "critique",
+        "audit"
+      ]
+    }
+  ]
+}

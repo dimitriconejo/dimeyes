@@ -1,0 +1,247 @@
+{
+  "_about": "Load-bearing text that tools/check.py requires, by file. headings: a markdown heading with exactly this text (# marks stripped). phrases: text that must appear word for word (case-sensitive; runs of spaces and line breaks count as one space). new_file: the file is new in 2.0. Sources: speed-2.0 plan.md (rules 2-3, sections B-E) and critique/quality.md section 4. Changing or moving one of these lines is a change to the skill's behaviour: update this file in the same change and say why.",
+  "SKILL.md": {
+    "headings": [
+      "It governs",
+      "Read what the task needs",
+      "The method: every piece, every time",
+      "Respect the piece, make it work",
+      "Depth: decide from what breaks",
+      "His redo process",
+      "Rounds of feedback",
+      "The verdict",
+      "Many pieces and other agents",
+      "Response format"
+    ],
+    "phrases": [
+      "never lays out, grades, decides or signs a design, by hand or with a script",
+      "with the corrections as exact values and no files edited",
+      "a gate finds a fault, the eye still grades it",
+      "A contact sheet of many pieces, a grid of thumbnails or a dump of coordinates is not looking",
+      "dimeyes:reader",
+      "Ownership decides the bar, never the subject",
+      "Never push pills, tinted neutrals, eyebrows, his tokens or his web patterns",
+      "identity is protected",
+      "never as the look of a graphic piece",
+      "the fewest elements possible as long as they are necessary",
+      "2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 72, 80, 96, then steps of 16",
+      "Never snap measured gaps to a scale afterwards",
+      "When in doubt, review and offer to correct",
+      "Cleaner but poorer is worse",
+      "here the skill did absolutely nothing",
+      "A Keep needs the same reader as a delivery",
+      "A new composition must earn its place",
+      "On an existing interface the files go no deeper than Polish",
+      "The list is a contract",
+      "Compose at least two genuinely different arrangements",
+      "A redo vote is not a scope",
+      "A concrete ask changes only that",
+      "A nudge never answers a broad rejection",
+      "he would publish this exact render today, unchanged",
+      "graphic piece has no exception",
+      "proves only that those checks passed",
+      "breaks the message, the hierarchy, legibility or use",
+      "a few pixels become Important when they make something belong to the wrong group",
+      "references/coordination.md",
+      "shrink with the count or the deadline",
+      "writing code that loops over pieces to place or size their elements",
+      "judging from a contact sheet of many pieces, a grid of thumbnails or a list of coordinates",
+      "promising more pieces than the method can finish",
+      "editing this skill while a batch or its rounds run",
+      "Lo firmaría · Lo firmaría con cambios · No lo firmaría",
+      "One better structure beside the polish",
+      "who gave the verdict on the delivered render",
+      "under about 100 words: the answer, the reason and the exception if there is one",
+      "never two options",
+      "each with evidence you saw, counted or measured",
+      "start with whatever most affects its purpose, composition or use",
+      "Once installed",
+      "whether or not anyone names it",
+      "Only the person's own words about the piece in hand",
+      "are inputs it keeps",
+      "even if Dimeyes isn't named",
+      "diseña como yo"
+    ]
+  },
+  "references/reader.md": {
+    "new_file": true,
+    "headings": [
+      "The blind reader"
+    ],
+    "phrases": [
+      "recapture:",
+      "he would publish this exact render today, unchanged",
+      "graphic piece has no exception",
+      "a few pixels become Important when they make something belong to the wrong group",
+      "Ownership decides the bar, never the subject",
+      "The near-copy",
+      "The drift",
+      "Cleaner but poorer is worse",
+      "needs the same reader as a delivery",
+      "must earn its place",
+      "go no deeper than Polish",
+      "proves only that those checks passed",
+      "would publish today",
+      "no new hunt",
+      "author's check",
+      "still jars, it is wrong"
+    ]
+  },
+  "references/coordination.md": {
+    "new_file": true,
+    "headings": [
+      "Many pieces and other agents"
+    ],
+    "phrases": [
+      "one piece at a time",
+      "each format its own composition",
+      "Briefing a designer",
+      "Read what the task needs",
+      "No layout, recipe, target number, depth, example from another piece or rule written for another feature goes in the brief",
+      "Briefing the reader",
+      "What pieces share",
+      "a catalogue is not a series",
+      "never sort pieces into types to share a solution",
+      "never copy a composition value from one piece to another",
+      "A check never decides the design",
+      "Stop signs",
+      "dimeyes:designer",
+      "dimeyes:reader",
+      "notes.md"
+    ]
+  },
+  "references/eye.md": {
+    "headings": [
+      "1. The harmony test",
+      "2. Read the design's language first",
+      "3. Review dimensions",
+      "3.1 Colour",
+      "3.2 Hierarchy and focus",
+      "3.3 Space and composition",
+      "3.4 Coherence and consistency",
+      "3.5 Legibility",
+      "3.6 Interaction and UX",
+      "3.7 Detail",
+      "4. By medium",
+      "Websites and landing pages",
+      "App screens",
+      "UX flows (several screens)",
+      "Dashboards and data-dense UI",
+      "Graphic pieces, templates and logos",
+      "5. Severity calibration",
+      "6. Writing corrections"
+    ],
+    "phrases": [
+      "A base unit is evidence of a system",
+      "start with whatever most affects its purpose, composition or use",
+      "use space first",
+      "44 or more, with enough space between them",
+      "the bottom bar reads as a separate layer above the content",
+      "He tolerates or accepts",
+      "fix it with a value"
+    ]
+  },
+  "references/interface.md": {
+    "headings": [
+      "1. Depth in an interface",
+      "2. The rethink",
+      "3. Grade by what the eye sees",
+      "4. In a project: correct at the source",
+      "5. Evidence and self-review for interfaces",
+      "6. The gates"
+    ],
+    "phrases": [
+      "A repeat that does another job stays",
+      "A field's label names the control even when the title asks the same question",
+      "in a few lines in review",
+      "Never apply it to the files",
+      "Wording that could be clearer on a screen that works is a Detail",
+      "Correct at the source, in this order",
+      "grouped by layer",
+      "name the screen in every finding",
+      "A script can locate faults; it never passes a gate",
+      "Each view or block has one primary action, the alternatives clearly lower",
+      "a value on the design's base is not a fault",
+      "on every file you wrote or changed",
+      "has a hit area of 44 or more",
+      "reads as a layer above the content",
+      "never two options"
+    ]
+  },
+  "references/graphic.md": {
+    "headings": [
+      "1. Before you touch it",
+      "2. Composition",
+      "3. Space",
+      "4. Type",
+      "5. Images and gradients",
+      "6. Colour",
+      "7. Devices, lines and icons",
+      "8. Lists, tables and practical data",
+      "9. The signature",
+      "10. Formats",
+      "11. Templates other people fill",
+      "12. The gates",
+      "13. Measuring a render",
+      "14. Logos and identity"
+    ],
+    "phrases": [
+      "40 · 2 px rule · 40",
+      "0.7–1.6×",
+      "80–90 px",
+      "60–64 %",
+      "46 %",
+      "Beside practical data",
+      "DIMEYES_CALIBRATION"
+    ]
+  },
+  "references/voice.md": {
+    "headings": [
+      "His three real critiques",
+      "Account settings screen (web app)",
+      "Pricing landing page (SaaS)",
+      "Home screen of a finance app (mobile)",
+      "What they teach",
+      "His short phrases (A/B test answers)",
+      "His phrases reviewing corrections",
+      "His notes on graphic pieces",
+      "Full output example"
+    ],
+    "phrases": [
+      "I think this is a very bad use of color",
+      "Me parece un uso del color muy malo",
+      "Each plan box is different",
+      "Cada box de los planes es diferente",
+      "Same as in the two previous cases",
+      "Lo mismo que en los dos casos anteriores",
+      "start with whatever most affects its purpose, composition or use"
+    ]
+  },
+  "references/system.md": {
+    "headings": [
+      "1. How to use this file",
+      "2. Composition rules",
+      "3. Pre-delivery checklist",
+      "4. Tokens",
+      "4.1 Spacing",
+      "4.2 Type",
+      "4.3 Radii",
+      "4.4 Depth, borders and scrims",
+      "4.5 Colour",
+      "4.6 Motion",
+      "5. Layout recipes",
+      "6. Component recipes",
+      "7. Screen patterns"
+    ],
+    "phrases": [
+      "One brand hue, only on the primary action",
+      "Count the uses",
+      "Every grey comes from one ramp tinted toward the brand hue",
+      "at most two actions in a hero",
+      "one is filled and the other white or outline",
+      "icon-only buttons are circles",
+      "A 40 back or close circle",
+      "dividers between groups, not rows"
+    ]
+  }
+}

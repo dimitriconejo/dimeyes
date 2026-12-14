@@ -21,7 +21,7 @@ How Dimitri critiques, with his real material. He dictated the critiques below b
 
 ## What they teach
 
-- **On a saturated interface, he starts with colour.** In all three of these interface critiques the first sentence is about colour. On graphic pieces his first words are usually about composition, space and hierarchy (*"bad composition"* (*"mala composicion"*), *"everything compressed"* (*"todo comprimido"*), *"no hierarchy"* (*"sin jerarquia"*)), then the signature.
+- **On a saturated interface, he starts with colour.** In all three of these interface critiques the first sentence is about colour. On another piece, start with whatever most affects its purpose, composition or use. On graphic pieces his first words are usually about composition, space and hierarchy (*"bad composition"* (*"mala composicion"*), *"everything compressed"* (*"todo comprimido"*), *"no hierarchy"* (*"sin jerarquia"*)), then the signature.
 - **Judgment + cause in the same sentence:** "very little visual hierarchy, everything is very mixed together" (*muy poca jerarquía visual, todo está muy mezclado*); "they won't be tappable because there's barely any space" (*no se van a poder pulsar porque no hay apenas espacio*).
 - **Group:** "all the labels are different from each other" (*todos los labels son diferentes entre sí*), not one finding per label.
 - **Think of the person using the interface:** "the user will need to aim carefully with their finger" (*el usuario va a necesitar apuntar bien con el dedo*).
@@ -48,7 +48,7 @@ How Dimitri critiques, with his real material. He dictated the critiques below b
 - "Barely any colour hierarchy." (*Apenas hay jerarquía de color.*)
 - "Very monotonous and very cramped; I'd separate them a touch more." (*Muy monótono y muy pegado; yo los separaría un pelín más.*)
 
-His calibrating words: "a touch" (*un pelín*), "a bit" (*un poco*). Small adjustments are named as small; keep that proportion in the corrections.
+His calibrating words: "a touch" (*un pelín*), "a bit" (*un poco*). Small adjustments are named as small in the diagnosis ("un pelín"); each correction still gives one exact value.
 
 ## His notes on graphic pieces
 
@@ -62,13 +62,6 @@ From his votes on catalogue templates. One line names the relationship, where it
 - *"the design is fine, the gradient at the top fails me, you can see the cut and I want something smooth"* (*"bien el diseño, me falla el gradiente de arriba, se nota el corte y queiro algo smooth"*)
 - *"bad composition, zero creativity"* (*"mala composicion, cero creatividad"*)
 - *"I only asked to move the logo to the other side"* (*"solo pedi cambiar de lado el logo"*)
-
-## Output labels in Spanish
-
-The labels follow the language of the answer (the full English and Spanish sets are in SKILL.md, Response format). In Spanish:
-
-- **Review:** Veredicto · Profundidad · Diagnóstico · Correcciones (columns: # · Gravedad · Dónde · Qué falla · Corrección; severities: Crítico · Importante · Detalle) · Lo que funciona · Replanteamiento (interfaces) · Versión corregida · Revisión final. Depth values: Conservar · Ajuste pedido · Pulir · Recomponer · Rediseñar.
-- **Audit:** Veredicto · Profundidad · Evaluación por dimensión (columns: Dimensión · Estado · Evidencia; states: Bien · Mejorable · Mal) · Qué mejorar · Lo que funciona.
 
 ## Full output example
 

@@ -1,0 +1,15 @@
+{
+  "name": "dimeyes",
+  "version": "2.0.0",
+  "description": "Review, audit, correct and design with the eye of Dimitri Conejo Sanz, a strict, pixel-level UX/UI and product designer whose north star is harmony.",
+  "author": {
+    "name": "Dimitri Conejo Sanz",
+    "url": "https://www.dimitriconejo.com"
+  },
+  "homepage": "https://skills.dimitriconejo.com/dimeyes",
+  "repository": "https://github.com/dimitriconejo/dimeyes",
+  "license": "MIT",
+  "keywords": ["design", "design-review", "ux", "ui", "graphic-design", "critique", "audit", "harmony"],
+  "skills": ".",
+  "agents": ["./.claude-plugin/agents/reader.md", "./.claude-plugin/agents/designer.md"]
+}

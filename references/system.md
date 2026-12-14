@@ -59,21 +59,27 @@ Goal: the eye feels harmony [his words]. Render at 1440 and 390, run `scripts/me
 - [ ] Every grey comes from one ramp tinted toward the brand hue (a blue brand gets blue-greys, not warm ones): no #000, no stray hex between steps.
 - [ ] Semantic colours only on real states; no gradients on text, badges or buttons beyond the canon sheen. A subtle gradient on a surface or hero card is fine when it adds beauty without saturating [his words].
 - [ ] Emojis: none, or a single one that adds value, counted in the colour budget; none decorative, repeated or beside the accent.
-- [ ] One focal point per screen; one filled primary per block; at most two actions in a hero.
+- [ ] One focal point per screen; one filled primary per block; at most two actions in a hero. With two, one is filled and the other white or outline, 16 apart.
 
 **Hierarchy and space**
 - [ ] Every spacing, size and line height is on the scale (6 and 10 are steps, 10 only inside small components; 36 tolerated; 44 and 52 as heights; 28 only as a type size). No 28 as spacing, no 45, 49, 59, 67 or odd values.
 - [ ] One section token per breakpoint (e.g. 112 / 72); section heads follow eyebrow 8, title 20, lede 56, content.
 - [ ] Proximity: every label and meta sits closer to what it describes than to the next group; the outer gap is ≥7× the inner.
+- [ ] Lists and settings: dividers between groups, not rows (iOS inset separators, mobile accordion rows and dashed FAQ rows excepted, §4.4).
 - [ ] The type ladder has clear jumps and no 11, 13, 15, 17, 22 or 44. One family (a serif only for reading, names or display). Headings at 630 and −0.044em, or 500 at tracking 0 in the icon library register.
 - [ ] Logo, page title and content share one x; grids divide with no remainder; no orphan in the last row; 2–4 px misalignments checked.
 
 **Components**
 - [ ] Siblings share height, radius, padding and structure: all fields one height, all cards one structure, one chip size.
 - [ ] Radii are concentric: child smaller than parent; with small padding, inner = outer − padding; never left nearly square; no 12 beside a 16.
+- [ ] Every button, chip, tab, toggle, search field, segmented control and badge is a pill (9999), apart from the 8, 10 and 12 uses §4.3 lists; icon-only buttons are circles. In the icon library register: one token, 16, for every control and card (14 for small controls, 24 for dialogs); pills only for icon-only buttons, swatches, the slider and the avatar.
 - [ ] Buttons on his heights (40/44/52/60, or 32/40/52/64), side padding twice the vertical (8/16, 12/24, 16/32), icon gap 10, sentence case, no repeated Save.
+- [ ] Status shows as a filled pill (the pale semantic fill with its dark text), not a dot with text: status is told apart faster, and there legibility outweighs restraint.
+- [ ] In app navigation (menu rows, the tab bar), every item pairs an icon with its label: icons help tell items apart.
+- [ ] An app sheet or modal header has three slots: a 40 back or close circle (#EAEAEC) on the left; a centred title (16–18 medium) or context pill (~160×36); an action pill (Save, ~60×40) or nothing on the right. 20 from the top and sides.
+- [ ] A settings row is a 16 label with a 12 grey helper 2–4 below, the control on the right (a toggle, or a value chip ~#EFEFEF); 32 between groups.
 - [ ] Every state drawn: hover (one step), press (.97), visible focus ring, disabled, loading (skeleton matches the geometry), empty (anchor + line + action), error.
-- [ ] Shadows only on floating layers (or the .03 card shadow); photos carry stacked scrims.
+- [ ] Depth: tint separates surfaces first; where a white surface sits on white and needs depth, a 1px gray-200 border (or the inset gray-300 ring) with the soft .03 card shadow: "elegant, without overdoing it" (*elegante, sin exagerar*). Shadows only on floating layers (or the .03 card shadow); photos carry stacked scrims.
 
 **Legibility and interaction**
 - [ ] Small text reads by eye at real size and distance (in his palettes, gray-600 or darker); placeholders, counts and footer heads still read; text over images is readable.

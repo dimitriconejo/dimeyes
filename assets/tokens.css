@@ -16,13 +16,13 @@
      then +16 (176, 192 ...). Names are the px value.
      10 is his: use it when 8 is too tight and 12 too loose (button icon gap,
      chip gap with icon, hit-area insets). Not a deviation.
-     6 and 36 are tolerated (mosaic gaps, separators, 36 px controls).
+     6 is a regular step (mosaic gaps). 36 is tolerated (separators, 36 px controls).
      The spacing scale omits 14 and 28 px (keys 3.5 and 7.5).
      44 and 52 are control heights, not spacing (see Control heights). */
   --space-0: 0px;
   --space-2: 2px;
   --space-4: 4px;
-  --space-6: 6px;     /* tolerated */
+  --space-6: 6px;     /* a regular step */
   --space-8: 8px;
   --space-10: 10px;   /* his value for when 8 and 12 don't work */
   --space-12: 12px;

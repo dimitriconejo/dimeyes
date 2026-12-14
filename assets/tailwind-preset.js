@@ -47,7 +47,7 @@ module.exports = {
       0: '0px',
       px: '1px',
       1: '2px',
-      1.5: '6px', // tolerated; note 1.5 (6) > 2 (4) in this remap
+      1.5: '6px', // a regular step; note 1.5 (6) > 2 (4) in this remap
       2: '4px',
       2.5: '6px', // 1.5 and 2.5 both map to 6px
       3: '8px',

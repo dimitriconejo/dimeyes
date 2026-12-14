@@ -327,7 +327,7 @@
     const v = visBox(svg);
     return { x0: r1(Math.max(b.x0, v.x0)), y0: r1(Math.max(b.y0, v.y0)), x1: r1(Math.min(b.x1, v.x1)), y1: r1(Math.min(b.y1, v.y1)) };
   };
-  // A raster or SVG file by its opaque pixels, where object-fit drew it (needs a readable image: same origin, data:, or file:// with --allow-file-access-from-files).
+  // A raster or SVG file by its opaque pixels, where object-fit drew it (needs a readable image: same origin or data:; measure-graphic.py serves the page's folder for that).
   const imgInk = img => {
     try {
       const w = img.naturalWidth, h = img.naturalHeight;

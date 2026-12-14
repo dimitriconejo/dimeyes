@@ -1,6 +1,6 @@
 # Calibration: how Dimitri decides
 
-**This is an evidence log, not a rulebook.** Never read it whole and never turn one entry into a rule: the rules live in `SKILL.md`, `graphic.md`, `eye.md` and `interface.md`. Search it for a topic when a call is on the edge, to see his words and what he chose. It is chronological, and some working rules changed after later tests. Older entries cite section names of their time ("How he corrects", "Two layers", the final polish sweep, Process §6, `eye.md` §4 Graphic design); those rules now live in SKILL.md, `graphic.md` and `interface.md`. A choice between versions and approval to publish are different verdicts.
+**This is an evidence log, not a rulebook.** Never read it whole and never turn one entry into a rule: the rules live in `SKILL.md`, `graphic.md`, `eye.md`, `interface.md`, `coordination.md` and, for his own style, `system.md`. Search it for a topic when a call is on the edge, to see his words and what he chose. It is chronological, and some working rules changed after later tests. Older entries may cite section names of their time; the rules now live in the files named above. A choice between versions and approval to publish are different verdicts.
 
 His 18 A/B decisions from a test with near-identical design pairs, his three written critiques and his open answers. ✓ = matched what his principles predicted · ✗ = contradicted them (the most valuable: these are the rules you can't deduce from what he says) · ~ = nuance.
 
@@ -110,11 +110,11 @@ The rules from this review live in `eye.md` (§3.1, §3.2, §3.4, §3.6, §3.7, 
 
 ## The final polish sweep (his words, 12 November 2026)
 
-After a second round repeated the parish's name in one post and made its top worse, he asked for a final sweep: *"after making the design, there should be a final polish sweep so you notice whether any inconsistency is left… always with a critical eye like mine, very hard."* (*"después de realizar el diseño, que haya un barrido final de pulido para darte cuenta de si queda alguna inconsistencia… siempre con un ojo crítico como el mío, muy duro."*) He accepts that two runs on the same design come out slightly different. What he won't accept is repeated information or a lack of attention. The sweep is Process §6 in SKILL.md.
+After a second round repeated the parish's name in one post and made its top worse, he asked for a final sweep: *"after making the design, there should be a final polish sweep so you notice whether any inconsistency is left… always with a critical eye like mine, very hard."* (*"después de realizar el diseño, que haya un barrido final de pulido para darte cuenta de si queda alguna inconsistencia… siempre con un ojo crítico como el mío, muy duro."*) He accepts that two runs on the same design come out slightly different. What he won't accept is repeated information or a lack of attention. The sweep is step 6 of the method in SKILL.md (The method: every piece, every time), with the medium's gates (`graphic.md` §12, `interface.md` §6).
 
 ## Second calibration test: at the pixel (12 November 2026)
 
-24 probes, two thirds graphic design, each isolating one variable. Values are on a 1080 canvas unless noted. These are evidence; the general rules drawn from them live in `eye.md` (§3.1, §3.3, §4 Graphic design, §6).
+24 probes, two thirds graphic design, each isolating one variable. Values are on a 1080 canvas unless noted. These are evidence; the general rules drawn from them live in `graphic.md` and in `eye.md` (§3.1, §3.3, §4, §6).
 
 | Probe | His answer | His reason (short) |
 |---|---|---|
@@ -145,13 +145,13 @@ After a second round repeated the parish's name in one post and made its top wor
 
 ## The catalogue templates test (13 November 2026)
 
-Five templates sampled at random from his catalogue and corrected with Dimeyes came back with pixel nudges only (2 to 12 px), all with "with changes", while the outlined ovals, a hairline that separated nothing, a line under every data row and an unchanged composition stayed. His reaction: *"the adjustments it made are minimal… it improves, yes, but it doesn't solve everything and it doesn't fully think like me."* (*"los ajustes que hizo son mínimos… mejora, sí, pero no soluciona todo y no piensa del todo como yo."*) The brief had told it to judge the templates "in their own language, not his style". The general rules drawn from this are in SKILL.md: ownership decides the style, not how hard the eye works; what ships in his products reaches his bar; language is not noise; composition first; and the verdict and bar check.
+Five templates sampled at random from his catalogue and corrected with Dimeyes came back with pixel nudges only (2 to 12 px), all with "with changes", while the outlined ovals, a hairline that separated nothing, a line under every data row and an unchanged composition stayed. His reaction: *"the adjustments it made are minimal… it improves, yes, but it doesn't solve everything and it doesn't fully think like me."* (*"los ajustes que hizo son mínimos… mejora, sí, pero no soluciona todo y no piensa del todo como yo."*) The brief had told it to judge the templates "in their own language, not his style". The general rules drawn from this are in SKILL.md (His eye and his style; Respect the piece, make it work; Depth: decide from what breaks; The verdict): ownership decides the style, not how hard the eye works; what ships in his products reaches his bar; language is not noise; composition first; and the verdict.
 
 ## Logo slot and safe areas (15 November 2026)
 
 While preparing a test on catalogue templates he pointed out that every template has an invisible slot for the user's logo and that the editor marks the safe areas the social networks require. In his words: *"I want the skill to know how to place the logo in the perfect spot, for social networks, the logo sizes can vary"* (*"quiero que el skill sepa colocar el logo en el lugar perfecto, para redes sociales, pueden variar los tamaños de los logos"*), and the safe areas *"affect the texts/content"* (*"afectan a los textos/contenido"*), while an image doesn't have to stay inside them. He wanted the skill to handle graphic design well across projects, including work outside this catalogue.
 
-Rules drawn from it (general, in `eye.md` §4 Graphic design): safe areas are a hard limit for text, logo and key content, while images and colour fields that bleed to the edge may cross them (an image sitting inside the canvas as an object keeps them; see the depth test below); the logo slot is part of the composition in any post or template that will carry a logo, placed on a content axis inside the safe area, on a calm ground, in the contrasting version, and fitted to the box by the logo's own shape.
+Rules drawn from it (general, in `graphic.md` §1, §9 and §10): safe areas are a hard limit for text, logo and key content, while images and colour fields that bleed to the edge may cross them (an image sitting inside the canvas as an object keeps them; see the depth test below); the logo slot is part of the composition in any post or template that will carry a logo, placed on a content axis inside the safe area, on a calm ground, in the contrasting version, and fitted to the box by the logo's own shape.
 
 ## The depth test (15 November 2026)
 
@@ -167,7 +167,7 @@ He said Dimeyes was too timid: *"it does a very subtle polish without daring… 
 | Archangels | Rebuild parts | Redo | No font combination in one title; two lines, not three; the redo is right *"even if it seems a touch boring to me"* (*"aunque me parezca un pelín aburrido"*) |
 | Veiled crosses | Redo | Redo | *"quite ugly"* (*"bastante feo"*); the redo still had too many text styles |
 | Spirit Week, colour bands | Redo | Rebuild parts | Good concept, badly executed; the bands go to 100 % width, and the colours need a meaning |
-| Mark 10:14 | Polish | Redo | One reference, one size; the whole verse at one size |
+| Mark 10:14 | Polish | Redo | One reference, one size; the whole verse at one size: *"they're part of the same context"* (*"forman parte de un mismo contexto"*) |
 | Before you arrive, A–D list | Polish | Redo | Rules full width, equal gaps; the redo changed the concept *"but it's very well done and improves on the original"* (*"pero está muy bien conseguido y mejora el original"*) |
 | Blessing of fields | Redo | Redo | *"boring… little hierarchy, too many things, badly categorised information"* (*"aburrido… poca jerarquía, demasiadas cosas, información mal categorizada"*); a bigger title |
 | I am the resurrection | Polish | Polish | A dark overlay, *"not that grey, which is stale"* (*"no ese gris que es rancio"*); a touch less leading on the title |
@@ -179,7 +179,7 @@ His open answers:
 - **What can change:** *"first order the information properly, and then I start redefining or removing things… see which text can be replaced by some graphic element… I try to respect everything, but I make all the changes I want, so that a piece ends up really consistent, beautiful"* (*"primero ordenar bien la información y ahí empiezo a redefinir o quitar cosas… ver qué cosas de texto se pueden sustituir por algún elemento gráfico… intento respetar todo, pero hago todos los cambios que me da la gana, para que una pieza quede bien consistente, preciosa"*).
 - **Where he starts:** *"I start reordering the information, changing sizes, trying until I reach a hierarchy and a composition that make me feel beauty and harmony in my eyes… and not flat or insipid things"* (*"comienzo a reordenar la información, cambiar tamaños, probar hasta lograr una jerarquía y una composición que me hace sentir belleza y armonía en los ojos… y no cosas planas o insípidas"*).
 
-The general rules drawn from it are in SKILL.md and `eye.md`:
+The general rules drawn from it are in SKILL.md, `graphic.md` and `eye.md`:
 - How deep to go: compare a polish with a recomposition and keep the better result.
 - His redo process.
 - Whose identity is protected.
@@ -195,7 +195,7 @@ The general rules drawn from it are in SKILL.md and `eye.md`:
 
 ## First blind check of the depth rules (15 November 2026)
 
-Clean sessions corrected twelve unseen pieces with the rewritten skill and with the previous one: six catalogue templates, plus posts for a bakery, a jazz club story, a yoga studio, a webinar, an NGO and a bookshop. Two judges per piece, who knew only his answers from the depth test, preferred the rewrite 22 to 2, and they agreed when the order was swapped. The rewrite was bolder and better composed in eleven pieces. It also showed five faults, now turned into general rules in SKILL.md and `eye.md`:
+Clean sessions corrected twelve unseen pieces with the rewritten skill and with the previous one: six catalogue templates, plus posts for a bakery, a jazz club story, a yoga studio, a webinar, an NGO and a bookshop. Two judges per piece, who knew only his answers from the depth test, preferred the rewrite 22 to 2, and they agreed when the order was swapped. The rewrite was bolder and better composed in eleven pieces. It also showed five faults, now turned into general rules in SKILL.md and `graphic.md`:
 - **It removed graphics that said something:** a stamp-edged card that was the piece's concept, a podcast waveform, a bookshop's stack of books, the highlight on the one special class. Rule: noise is not the same as a graphic that says something.
 - **It dropped lines without saying so:** a "presents" line, a badge, a kicker. Rule: the content list is a contract.
 - **It weakened the call to action** by turning buttons into plain lines. Rule: the call to action stays the second level.
@@ -215,8 +215,8 @@ He then judged the same twelve unseen pieces himself, blind, comparing the rewri
 
 Lessons:
 - Judges given only his words are not a proxy for his eye; only his own picks count.
-- A redo has to be clearly more elegant and keep the hook, or the polish wins; a close call is shown to him as an alternative (SKILL.md, How he corrects).
-- Spacing inside text blocks gets a concrete minimum (`eye.md` §4).
+- A redo has to be clearly more elegant and keep the hook, or the polish wins; a close call is shown to him as an alternative (SKILL.md, Depth: decide from what breaks).
+- Spacing inside text blocks gets a concrete minimum (`graphic.md` §3).
 
 ## The reference study (16 November 2026)
 
@@ -239,13 +239,13 @@ His words on the signed ones: *"when we talk about elegance it isn't using super
 
 What did not separate them: the amount of empty ground, the side margins and the scale ratio (two rejected posts had titles 16–20× their small text). A bigger title or more air does not make a piece elegant, and the size-ratio row is not a target: never shrink a hook to bring it down.
 
-Rules drawn (`eye.md` §3.1, §3.4 and §4, What makes a piece elegant to him; SKILL.md, the redo process and the sweep):
+Rules drawn (`graphic.md` §2, §4 and §6; `eye.md` §3.1 and §3.4; SKILL.md, His redo process and the method, step 6):
 - **One protagonist that clearly wins,** fused with the image when both are big. All 26 signed posts have one leader; when type and image are both large, the type sits on the image, crosses a cut-out or takes the image's width. The rejected posts stack two masses of similar weight (plates against a title, two equal portraits, a table against a title).
 - **Groups, not a chain of bands,** with the small information anchored to the frame.
 - **Two or three sizes, never two neighbours almost alike.** Near sizes in one face (1.03–1.3×) appear in four rejected posts and in no signed one.
 - **Movement, or a reduced static piece.** Signed posts use a median of 2.5 spatial devices; the static ones he signed are reduced (about four or five elements, two sizes, a calm field of 60 % or more).
 - **Type on a photo in one flat colour** when size already separates the levels; contrast from where the text sits.
-- **No neon ground behind the type:** no signed post has a neon, lime or mustard ground behind the type; four rejected ones do. His third blind check (below) narrowed this: a mustard ground with a deep blue title won, so only neon grounds stay as a limit, and colour is judged as a pair (`eye.md` §3.1).
+- **No neon ground behind the type:** no signed post has a neon, lime or mustard ground behind the type; four rejected ones do. His third blind check (below) narrowed this: a mustard ground with a deep blue title won (it gave him *"more visual harmony"* (*"más armonía visual"*) than the same piece turned all blue with yellow type), so only neon grounds stay as a limit, and colour is judged as a pair (`eye.md` §3.1).
 
 Limits: these are art, culture and design posts more than small-business ones, and most ignore platform safe areas, so the safe-area rules stand unchanged. His earlier calibrations (equal distances inside a compact centred stack, 48 over 44 between separate blocks) stay, now scoped to where he chose them.
 
@@ -260,7 +260,7 @@ Clean sessions corrected twelve unseen pieces (six catalogue templates never use
 - **Neither for the café:** the old version *"overloads the top"* (*"sobrecarga arriba"*) (badge, title, description and availability stacked), the new one solved that but its brown panel *"is horrible"* (*"es horrible"*); the new title face was better than the original.
 - Two pieces were near ties (the rosaries and the silent weekend).
 
-Lessons, now in SKILL.md and `eye.md`:
+Lessons, now in SKILL.md and `graphic.md`:
 - Colour is judged as a pair; a palette that works stays in a polish, and a new dark field is near-black or a clean deep tone, never a muddy brown.
 - Practical information is categorised: when, where and the conditions each on its own line, the key datum leading, with no new text styles. One uniform small block fuses.
 - A bordered circle photo is a dated device. A price badge is judged by its execution: his objection was the air inside it, and in the sixth check the version that kept the bike workshop's badge won.
@@ -272,7 +272,7 @@ Twelve more unseen pieces, eight of them commercial posts from outside his catal
 
 Across the three blind checks against 1.0.2: 4–6–2, 5–5–2 and 4–8–0, so 13 for the rewrite, 19 for 1.0.2 and 4 neither. The rewrite delivered a plain polish in one of 24 pieces; every other time it delivered a partial or full rebuild, while 1.0.2 corrected inside the original structure more often. Its rebuilds won 9 of 23. He prefers the correction that stays closer to the original structure and gets the spacing right, more often than a recomposition made by a clean session.
 
-At the time, this led to treating polish as the default delivery. Later catalogue reviews exposed the limit of that interpretation. The current depth decision is in “How he corrects” in `SKILL.md`.
+At the time, this led to treating polish as the default delivery. Later catalogue reviews exposed the limit of that interpretation. The current depth decision is in “Depth: decide from what breaks” in `SKILL.md`.
 
 ## His fifth blind check (16 November 2026)
 
@@ -286,7 +286,7 @@ Twelve more unseen pieces: six catalogue templates drawn at random and six comme
 
 Measured on the 96 corrections of the last four checks, the rewrite left fewer text styles than 1.0.2 in 30 of 48 pieces and never more (3.4 against 4.7 on average). In those pieces it won 10 of the 27 he decided. When 1.0.2 kept a third typeface that carried the piece's voice (a script hook, a condensed display face), 1.0.2 won 7 of 9. The commercial losses show the same thing on the render: the rewrite cut the script hook and the price badge of the bike workshop, set the optician's offer as a small subline, turned the theatre's credits and date into one flat body style, and dropped the race's italic display face and its colours. 1.0.2 kept each of those and fixed how it was used.
 
-Rule drawn: respect the piece and make it work (SKILL.md, How he corrects). The voice stays, its faces included, and the counts only find a sprawl: one role set several ways, or styles that mean nothing. Never cut the voice or merge roles to reach a number. The numbers of The reference study describe the posts he loves; they judge and compose, they are never imposed on someone else's piece.
+Rule drawn: respect the piece and make it work (SKILL.md, Respect the piece, make it work). The voice stays, its faces included, and the counts only find a sprawl: one role set several ways, or styles that mean nothing. Never cut the voice or merge roles to reach a number. The numbers of The reference study describe the posts he loves; they judge and compose, they are never imposed on someone else's piece.
 
 ## His seventh blind check (16 November 2026)
 
@@ -367,7 +367,7 @@ Thirty templates from the same catalogue (ten chosen and twenty drawn at random)
 - **Display tracking.** Twice he asked for tighter tracking on a display serif that spreads its letters.
 - **Space.** Three comments on wasted or deserted space, one with his own fix: a small wheat ear in an empty corner of a Eucharistic prayer.
 
-Rules drawn (SKILL.md, Language is not noise and How he corrects; `eye.md` §3.7 and §4): lines and frames are judged by their job; a slot collision is not a structural failure on its own; a partial rebuild that only reflows is poorer; the line that completes the title joins its group; the slot aligns with the block it faces; freed space is used.
+Rules drawn (SKILL.md, Respect the piece, make it work; `graphic.md` §2, §3, §7 and §9): lines and frames are judged by their job; a slot collision is not a structural failure on its own; a partial rebuild that only reflows is poorer; the line that completes the title joins its group; the slot aligns with the block it faces; freed space is used.
 
 ## His fifteenth check: twenty templates, 1.3 against the round-fourteen rules, blind (18 November 2026)
 
@@ -511,7 +511,7 @@ Dimitri first saw the finished version alone. He asked to see it beside the labe
 
 ## Catalogue redesign rounds in three formats (25–27 November 2026)
 
-A batch session redesigned about 300 catalogue templates in square, portrait and story, and Dimitri accepted or rejected each one on a review board, with a comment when he rejected. The full case notes are kept privately (`assets/calibration/catalogue-rounds-2026-11-26.md`, local installs only). What they show, in general terms:
+A batch session redesigned about 300 catalogue templates in square, portrait and story, and Dimitri accepted or rejected each one on a review board, with a comment when he rejected. The full case notes are kept privately, beside the signed pieces when present (`graphic.md` §1). What they show, in general terms:
 
 - **The pilot worked; the batches didn't.** Ten templates worked one at a time, each looked at side by side with its original, reached his approval in 19 proposals. Later batches of 90–300 templates were produced by scripts in about ten seconds per design, with validators that forced every proposal to differ from its original and kept the logo slot fixed, and with readers who had seen only part of this skill. He rejected most of them: *"here the skill did absolutely nothing"* (*"aqui el skill no hizo absolutamente nada"*), *"they're basically copies of the original"* (*"son copias básicamente del original"*), *"you completely leave the lines of the design's style"* (*"te sales completamente de las líneas del estilo de diseño"*), *"the final judgement is Dimeyes', not yours"* (*"el juicio final es de dimeyes, no tuyo"*).
 - **Two opposite failures.** Near-copies (logo moved, gaps nudged) of weak originals, and recompositions that dropped the original's style or its useful devices (*"you changed the style completely"* (*"cambiaste totalmente el estilo"*), *"you removed the little table"* (*"eliminaste la tablita"*)). He accepted near-copies of strong originals and full recompositions of weak ones when the result was clearly better and in the same family.
@@ -520,4 +520,4 @@ A batch session redesigned about 300 catalogue templates in square, portrait and
 - **Measurement as a judge failed.** A pass that snapped 2,377 gaps to his scale changed 298 of 300 variants, and he answered *"the skill barely did anything to the original designs"* (*"el skill apenas hizo nada en los diseños originales"*). Readers that wrote "I'd sign it" on 14 of 14 were overruled on 4; a judge that cleared 100 of 100 was overruled on 45 of 80.
 - **Reusability.** A design so tied to one prayer that it serves no other text was rejected for a catalogue an assistant will fill.
 
-These lessons are written as general rules in SKILL.md (method, depth, rounds of feedback, verdict, many pieces) and `graphic.md` (§3 Space, §9 The signature, §10 Formats, §12 The gates).
+These lessons are written as general rules in SKILL.md (method, depth, rounds of feedback, verdict), `coordination.md` (many pieces) and `graphic.md` (§3 Space, §9 The signature, §10 Formats, §12 The gates).

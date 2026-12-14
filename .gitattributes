@@ -1,5 +1,12 @@
-# Keep repo plumbing out of GitHub's "Download ZIP", git archive and the release ZIP.
+# LF everywhere: a Windows checkout with CRLF breaks some SKILL.md frontmatter parsers.
+* text=auto eol=lf
+
+# Keep dev files out of GitHub's "Download ZIP", git archive and the release ZIP: the ZIP is the skill only.
 /.github export-ignore
 /.gitignore export-ignore
 /.gitattributes export-ignore
+/.claude-plugin export-ignore
+/tools export-ignore
+/CHANGELOG.md export-ignore
+/CONTRIBUTING.md export-ignore
 /assets/calibration export-ignore
