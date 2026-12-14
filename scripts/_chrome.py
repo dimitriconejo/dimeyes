@@ -15,6 +15,8 @@ Standard library only, Python 3.8+. Exit code of the self-test: 0 ok, 1 failed, 
 import base64, functools, http.server, json, os, shutil, signal, socket, struct, subprocess, sys
 import tempfile, threading, time, urllib.error, urllib.parse, urllib.request
 
+START_TIMEOUT = 90  # seconds for the browser to open its DevTools port
+
 TIMEOUT = 60  # seconds per render or measure
 LOAD_WAIT = 15  # seconds for the load event; after that the page is taken as it stands, with a note
 TOUCH_BELOW = 768
@@ -183,7 +185,8 @@ class Browser:
         return ': ' + lines[-1][:300] if lines else ''
 
     def _connect(self):
-        port_file, end = os.path.join(self.profile, 'DevToolsActivePort'), time.time() + 30
+        # A first launch on a cold Windows machine can take well over 30 s (seen on CI runners).
+        port_file, end = os.path.join(self.profile, 'DevToolsActivePort'), time.time() + START_TIMEOUT
         while True:
             if self.proc.poll() is not None:
                 raise ChromeError('the browser exited at start (code %s%s); check that it runs on this machine'
@@ -194,7 +197,7 @@ class Browser:
                 break
             except (OSError, ValueError):
                 if time.time() > end:
-                    raise ChromeError('the browser did not start in 30 s' + self._stderr_tail())
+                    raise ChromeError('the browser did not start in %d s' % START_TIMEOUT + self._stderr_tail())
                 time.sleep(0.05)
         try:
             opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))  # never send 127.0.0.1 through a proxy
